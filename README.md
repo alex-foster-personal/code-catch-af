@@ -4,6 +4,8 @@ Code Catch is a small macOS background app that puts a verification code on your
 
 Started Wed 25 Nov 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![Made-up text messages go in: the tool picks the sign-in code out of a bank text with a sort code in it, and ignores a door code and an order number.](docs/demo.svg)
+
 ## Requirements
 
 - macOS 14 or later
