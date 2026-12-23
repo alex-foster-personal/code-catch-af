@@ -1,0 +1,46 @@
+{"id": "plain", "text": "Your Example verification code is 482913", "code": "482913"}
+{"id": "prefix-digit", "text": "K-719304 is your Acme verification code.", "code": "719304"}
+{"id": "dashed", "text": "Your Acme code: 305-118\nKeep it to yourself", "code": "305118"}
+{"id": "spaced", "text": "Acme: your verification code is 640 287. It lasts 10 minutes.", "code": "640287"}
+{"id": "domain-bound", "text": "Your Acme code is 7719\n\n@example.com #7719", "code": "7719"}
+{"id": "subject-only", "text": "Subject: 580264 is your Example confirmation code\n", "code": "580264"}
+{"id": "letters-digits", "text": "Your Example security code: 7KQ2XD", "code": "7KQ2XD"}
+{"id": "all-letters", "text": "Your Example verification code: QWMZRTKA", "code": "QWMZRTKA"}
+{"id": "four-digit", "text": "Acme code 6031", "code": "6031"}
+{"id": "passcode", "text": "Your one-time passcode: 90417 Do not share it.", "code": "90417"}
+{"id": "code-first", "text": "Use 773052 to verify your Example account.", "code": "773052"}
+{"id": "cue-far", "text": "Verification requested for your Example account. Enter 214906 on the sign-in page.", "code": "214906"}
+{"id": "no-space", "text": "Login code:882146", "code": "882146"}
+{"id": "chinese", "text": "【Example】您的验证码是530981，5分钟内有效。", "code": "530981"}
+{"id": "spanish", "text": "Tu código de verificación es 662409", "code": "662409"}
+{"id": "sort-code-beside", "text": "Example Bank: your code to approve transfer to sort code 00-00-00 is 975310", "code": "975310"}
+{"id": "unrelated-keys", "text": "Your verification code is 246810. Printer settings are unchanged.", "code": "246810"}
+{"id": "wifi-provider", "text": "Example Cafe wifi: the sign-in code is 357913", "code": "357913"}
+{"id": "door-mentioned", "text": "About the gate code, ask reception. Your verification code is 864209", "code": "864209"}
+{"id": "with-url", "text": "Your verification code is 604218. Help: https://example.com/help/99999", "code": "604218"}
+{"id": "with-phone", "text": "Your security code is 604218. Questions? Call 555 0142.", "code": "604218"}
+{"id": "expiry-number", "text": "Your OTP is 150932 and expires in 1440 minutes.", "code": "150932"}
+{"id": "promo", "text": "Verify your email to get 15% off teapots. Your code is 551500", "code": null}
+{"id": "promo-word", "text": "Verify your email to unlock your promo, then show 551500 at the till", "code": null}
+{"id": "points", "text": "Verify your email to collect 5000 points", "code": null}
+{"id": "order-shipped", "text": "Enter your verification details to track order 5550199", "code": null}
+{"id": "log-in-order", "text": "Verify your email, then check order 7001234 on example.com", "code": null}
+{"id": "ticket", "text": "To verify, quote #60606 in your reply", "code": null}
+{"id": "card-pin", "text": "Verification complete. A new card PIN, 2468, was set for the demo account", "code": null}
+{"id": "door", "text": "Please verify your booking. The door code for the pottery studio is 7342", "code": null}
+{"id": "door-after", "text": "9157 is your new gate code", "code": null}
+{"id": "zip", "text": "ZIP code: 90210", "code": null}
+{"id": "order-code", "text": "Booking code 6620418 for the ferry", "code": null}
+{"id": "wifi-password", "text": "Guest wifi password: 12345678. Verify you accept the house rules", "code": null}
+{"id": "network-password", "text": "Verify your device. Network password is: 00000000", "code": null}
+{"id": "postcode", "text": "Verify your parcel delivery. Postcode: 00000", "code": null}
+{"id": "support-number", "text": "To verify a return, write to help@example.com #20241", "code": null}
+{"id": "price", "text": "Please verify the total of $0000 before Friday", "code": null}
+{"id": "phone", "text": "Verify your number: call 5550100 when you can", "code": null}
+{"id": "phone-with-cue", "text": "To verify, call 1 800 555 0142", "code": null}
+{"id": "year", "text": "Verify your details for the 2031 season", "code": null}
+{"id": "chat", "text": "see you at 1930, table for 4", "code": null}
+{"id": "newsletter-issue", "text": "Welcome to the Example newsletter, issue 1204", "code": null}
+{"id": "no-number", "text": "Your verification code will arrive shortly", "code": null}
+{"id": "next-line", "text": "Enter this code to continue:\n\n418273", "code": "418273"}
+{"id": "french", "text": "Votre code de vérification est 936250", "code": "936250"}
